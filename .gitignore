@@ -5,7 +5,6 @@ dist/
 .tanstack/
 
 # Environment files
-!.env.example
 *.local
 
 # Logs
@@ -27,3 +26,6 @@ Thumbs.db
 *.sln
 *.sw?
 config.bat
+
+# Local credentials
+!.env.example
