@@ -234,5 +234,8 @@
       "destination": "/services/ai-automation-voice-agents",
       "permanent": true
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": false
+  }
 }
