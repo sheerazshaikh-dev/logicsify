@@ -29,3 +29,5 @@ config.bat
 
 # Local credentials
 !.env.example
+
+# security: never commit editor auto-run tasks
